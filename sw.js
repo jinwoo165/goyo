@@ -1,5 +1,5 @@
 /* Every cache is scoped to this app's directory. Never delete sibling-app caches. */
-const SHELL_VERSION = '2.0.2';
+const SHELL_VERSION = '2.0.3';
 const SCOPE = new URL('./', self.location.href);
 const AUDIO_SCOPE = new URL('https://jinwoo165.github.io/ddalkkak/goyo/');
 const PREFIX = `goyo-${encodeURIComponent(SCOPE.pathname)}`;
